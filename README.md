@@ -3,7 +3,7 @@
 ## Overview
 Welcome to the FDPE Technical Challenge!
 
-This is a takehome technical challenge that should take between 2 - 3 hours at most. This isn't a programming interview - it's designed to help us understand how you navigate an unknown technical product and use your troubleshooting skills to find issues and make recommendations. Once you've finished this challenge, you'll submit a short write-up to us and then we'll walkthrough your solution on an interview call to go through the details together.
+This is a takehome technical challenge that should take between 3 - 4 hours. This isn't a programming interview - it's designed to help us understand how you navigate an unknown technical product and use your troubleshooting skills to find issues and make recommendations. Once you've finished this challenge, you'll submit a short write-up to us and then we'll walkthrough your solution on an interview call to go through the details together.
 
 As part of this challenge, you'll start to get more familiar with Fides as a product and our documentation. Here are some initial links for reference which might come in handy:
 - [Ethyca Docs Site](https://ethyca.com/docs)
@@ -85,7 +85,7 @@ Help the customer! You can use any of your preferred tools, languages, editors, 
 
 ## Notes
 - Please work independently without code review by others.
-- It's our intention that you spend between 2 and 3 hours on this task.
+- It's our intention that you spend between 3 and 4 hours on this task.
 - This challenge is deliberately vague on detail to give candidates the opportunity for a wide range of solutions. That being said, feel free to reach out and ask questions as needed.
 - There is no 100% correct solution, be creative! We are just as interested in your approach to problem solving as we are in your actual solution.
 - Remember that we'll schedule a debrief interview with you afterwards to discuss the code and ask questions, so you'll be able to explain what you've done!
