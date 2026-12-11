@@ -1,0 +1,24 @@
+{
+  "fides_key": "cookie_house_analytics_database",
+  "organization_fides_key": "default_organization",
+  "name": "Cookie House Analytics Database",
+  "description": "Analytics database for Cookie House metrics.",
+  "system_type": "Database",
+  "egress": [],
+  "ingress": [
+    {
+      "fides_key": "cookie_house_postgresql_database",
+      "type": "system",
+      "data_categories": ["user.contact.email"]
+    }
+  ],
+  "privacy_declarations": [
+    {
+      "name": "Analytics Metrics",
+      "data_categories": ["user.contact.email"],
+      "data_use": "analytics.reporting.system",
+      "data_subjects": ["customer"]
+    }
+  ],
+  "administrating_department": "Engineering"
+}
