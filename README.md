@@ -1,5 +1,7 @@
 # Ethyca Technical Challenge — Forward Deployed Privacy Engineer (FDPE)
 
+[![CI](https://github.com/sumoward/fde-takehome/actions/workflows/ci.yml/badge.svg)](https://github.com/sumoward/fde-takehome/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.12-3776ab.svg)](scripts/fides_system_manager.py)
+
 Solution repository for the Ethyca FDPE take-home challenge.
 
 > **Wiki & Reflections:** See [`wiki/Home.md`](wiki/Home.md) and [`wiki/Lessons-Learned.md`](wiki/Lessons-Learned.md) for lessons learned on AI, Python/Bash API tooling, and Ethyca's take-home challenges.
