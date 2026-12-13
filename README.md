@@ -2,6 +2,8 @@
 
 Solution repository for the Ethyca FDPE take-home challenge.
 
+> **Wiki & Reflections:** See [`wiki/Home.md`](wiki/Home.md) and [`wiki/Lessons-Learned.md`](wiki/Lessons-Learned.md) for lessons learned on AI, Python/Bash API tooling, and Ethyca's take-home challenges.
+
 ## Deliverables
 
 1. **[`customer_reply.md`](customer_reply.md)** — Customer email response to Jane Doe (Cookie House Engineering) diagnosing the immediate `POST /api/v1/system` error (`"egress": "null"`), proactively catching two follow-up issues (slash-delimited `user/contact/email` instead of Fideslang dot notation, and verifying the upstream `postgres` `fides_key`), providing a corrected JSON payload, and explaining safe system updates via **GET → modify → `PUT /api/v1/system`** (and `POST /api/v1/system/upsert`).
