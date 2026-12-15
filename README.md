@@ -48,3 +48,14 @@ python3 scripts/fides_system_manager.py create scripts/analytics_system.json
   - The customer's payload has **layered errors**: fixing `"egress": "null"` alone would immediately uncover `"user/contact/email"` (invalid slash delimiter in `FidesKey`) and potentially an unlinked `"postgres"` `fides_key`. Addressing all three in one reply avoids frustrating back-and-forth emails.
   - Because `PUT /api/v1/system` is a full replacement rather than a partial patch, it is critical to warn the customer to fetch the full system first so they don't overwrite existing `privacy_declarations` or flows.
 - **Feedback on this challenge**: Great realistic FDPE scenario! Embedding multiple subtle payload issues (JSON type error, Fideslang key syntax, and system key lookup) alongside a follow-up lifecycle question closely mirrors real customer troubleshooting.
+
+## Documentation
+
+- [Project wiki](https://github.com/sumoward/fde-takehome/wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
